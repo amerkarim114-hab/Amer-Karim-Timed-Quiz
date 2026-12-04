@@ -1,0 +1,12 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amer Karim Timed Quiz | تدريب على اختبار بوقت</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Amer Karim Timed Quiz</h1><p>تدرّب على مسابقات المحاولة الواحدة بوقت محدد. اكتب أسئلتك، حدد الوقت، وابدأ. أداة تدريب شخصية وليست الموقع الرسمي لأي فريق. الأسئلة تتحفظ في متصفحك فقط.</p><a href="https://eng-amer-karim.vercel.app">eng-amer-karim.vercel.app</a></header>
+<main>
+<section id="setup"><h2>الأسئلة</h2>
+<p class="hint">كل سؤال في فقرة منفصلة بسطر فاضي. السطر الأول هو السؤال، وبعده الاختيارات، والصحيح يبدأ بـ *</p>
+<textarea id="src" rows="12" aria-label="Questions"></textarea>
+<div class="row"><label>الوقت (دقائق) <input type="number" id="mins" min="1" max="180" value="5"></label><label>خصم الإجابة الغلط <input type="number" id="pen" min="0" max="1" step="0.25" value="0"></label><button id="start" class="primary">ابدأ المحاولة</button></div><p id="err" role="alert"></p></section>
+<section id="run" hidden><h2>الوقت المتبقي: <span id="t">0</span> ث</h2><div id="qs"></div><button id="fin" class="primary">سلّم الآن</button></section>
+<section id="res" hidden><h2>النتيجة</h2><div id="sum"></div><div id="rev"></div><button id="again">محاولة جديدة</button></section>
+</main><footer>Built by Amer Karim. محاولة واحدة لكل جلسة: الإجابات لا تتغير بعد التسليم.</footer>
+<script src="lib.js"></script><script src="app.js"></script></body></html>
